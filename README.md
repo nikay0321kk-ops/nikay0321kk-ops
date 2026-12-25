@@ -1,7 +1,7 @@
 # My Digital Literacy & AI Portfolio
 
 ## About me
-I’m Y Nika. I study Computer Science at CADT
+I’m Y Nika. I study Computer Science at CADT.
 
 ## What I learned
 - How to verify AI output
