@@ -1,16 +1,18 @@
-## Hi there 👋
+# My Digital Literacy & AI Portfolio
 
-<!--
-**nikay0321kk-ops/nikay0321kk-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
+I’m Y Nika. I study Computer Science at CADT
 
-Here are some ideas to get you started:
+## What I learned
+- How to verify AI output
+- How to create a public repository on GitHub
+- How to format a page with Markdown
+- How to keep private data out of public repositories
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools I used
+- GitHub: stored my portfolio and tracked changes
+- Claude: helped me draft this README
+
+## Contact
+
+Email: nikay0321kk@gmail.com
